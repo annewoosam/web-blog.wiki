@@ -4,7 +4,7 @@ Seed initialized.
 
 Model:
 ```sh
-blog_post_id, posted_by, date_posted, title, content, views, hearts, date_updated.
+blog_post_id, channel_name, posted_by, date_posted, title, content, views, hearts, date_updated.
 ```
 
 One of the reasons to track blog posts is for content ideas.
